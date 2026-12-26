@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.telusko.SpringBootGradleAppApplicationTests" tests="1" skipped="0" failures="0" errors="0" timestamp="2026-12-26T07:55:18.825Z" hostname="ACER_NITRO_5" time="2.279">
+  <properties/>
+  <testcase name="contextLoads()" classname="com.telusko.SpringBootGradleAppApplicationTests" time="0.649"/>
+  <system-out><![CDATA[13:25:19.017 [Test worker] INFO org.springframework.test.context.support.AnnotationConfigContextLoaderUtils -- Could not detect default configuration classes for test class [com.telusko.SpringBootGradleAppApplicationTests]: SpringBootGradleAppApplicationTests does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+13:25:19.124 [Test worker] INFO org.springframework.boot.test.context.SpringBootTestContextBootstrapper -- Found @SpringBootConfiguration com.telusko.SpringBootGradleAppApplication for test class com.telusko.SpringBootGradleAppApplicationTests
+13:25:19.207 [Test worker] INFO org.springframework.test.context.support.AnnotationConfigContextLoaderUtils -- Could not detect default configuration classes for test class [com.telusko.SpringBootGradleAppApplicationTests]: SpringBootGradleAppApplicationTests does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+13:25:19.208 [Test worker] INFO org.springframework.boot.test.context.SpringBootTestContextBootstrapper -- Found @SpringBootConfiguration com.telusko.SpringBootGradleAppApplication for test class com.telusko.SpringBootGradleAppApplicationTests
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+
+ :: Spring Boot ::                (v4.1.4)
+
+2026-12-26T13:25:19.503+05:30  INFO 4036 --- [SpringBootGradleApp] [    Test worker] c.t.SpringBootGradleAppApplicationTests  : Starting SpringBootGradleAppApplicationTests using Java 21.0.12.1 with PID 4036 (started by mycom in C:\Users\mycom\Desktop\Java Full Course Telusko\Java Projects using Gradle\SpringBootGradleApp)
+2026-12-26T13:25:19.505+05:30  INFO 4036 --- [SpringBootGradleApp] [    Test worker] c.t.SpringBootGradleAppApplicationTests  : No active profile set, falling back to 1 default profile: "default"
+2026-12-26T13:25:20.442+05:30  INFO 4036 --- [SpringBootGradleApp] [    Test worker] c.t.SpringBootGradleAppApplicationTests  : Started SpringBootGradleAppApplicationTests in 1.172 seconds (process running for 2.473)
+]]></system-out>
+  <system-err><![CDATA[Mockito is currently self-attaching to enable the inline-mock-maker. This will no longer work in future releases of the JDK. Please add Mockito as an agent to your build as described in Mockito's documentation: https://javadoc.io/doc/org.mockito/mockito-core/latest/org.mockito/org/mockito/Mockito.html#0.3
+WARNING: A Java agent has been loaded dynamically (C:\Users\mycom\.gradle\caches\modules-2\files-2.1\net.bytebuddy\byte-buddy-agent\1.18.17\16c2b8827ef3d3bd0009885203ab81498b04b0a8\byte-buddy-agent-1.18.17.jar)
+WARNING: If a serviceability tool is in use, please run with -XX:+EnableDynamicAgentLoading to hide this warning
+WARNING: If a serviceability tool is not in use, please run with -Djdk.instrument.traceUsage for more information
+WARNING: Dynamic loading of agents will be disallowed by default in a future release
+]]></system-err>
+</testsuite>
